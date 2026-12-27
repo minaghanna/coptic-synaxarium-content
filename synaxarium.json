@@ -1,6 +1,6 @@
 {
-  "version": 49,
-  "updatedAt": "2026-12-26T17:02:20Z",
+  "version": 50,
+  "updatedAt": "2026-12-27T18:57:45Z",
   "days": {
     "1-1": {
       "copticDay": "Thout 1",
@@ -1805,6 +1805,12 @@
     "4-19": {
       "copticDay": "Kiahk 19",
       "readings": [
+        {
+          "id": "4-19-the-departure-of-pope-gabriel-vi-91st-pope-of-alexandria-6d7134cbd567",
+          "copticDate": "4-19",
+          "title": "The Departure of Pope Gabriel VI, 91st Pope of Alexandria",
+          "story": "On this day in the year 1191 of the martyrs (1474 A.D.), Pope Gabriel VI, the 91st Patriarch of Alexandria, departed. He was born in a village called El-Ara-aba el-Madfounah, in the district of al-Baliyana. He became a monk in the monastery of St. Antony (Antonius) and was promoted in the monastery until he became its abbot. After the departure of Pope Mettaos II, the bishops and the lay leaders (Archons) convened to choose the new pope. They selected this father for his many virtues, and they consecrated him patriarch with the name Pope Gabriel VI. He resided in the patriarchal residence (cell) in the ancient church of the Virgin Mary in Haret Zuweila. The duration of his papacy was eight years and six months. It was dominated by peace and tranquility, and the church was not disturbed by any difficulties. He continued rebuilding and restoring the churches and teaching his flock. When he completed his good endeavor, he departed in peace. His funeral was celebrated in a solemn public procession from Haret Zuweila to the El-Khandaq monastery of St. Roweis. He was entombed in the tomb of the patriarchs under the church of Anba Roweis. The blessing of his prayers be with us all. Amen."
+        },
         {
           "id": "4-19-the-departure-of-st-john-bishop-of-el-borollos-who-gathered-the-biograph-67cdcedfc9fdfc85",
           "copticDate": "4-19",
